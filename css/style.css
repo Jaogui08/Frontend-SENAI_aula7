@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Special Elite", system-ui;
+}
+nav{
+    background-color: #1a1a1a;
+    color: #e6d1bf;
+    display: flex;
+    align-items: center;
+}
+nav img{
+    height: 130px;
+    margin-bottom: 20px;
+    margin-left: 15px;
+    margin-right: 30px;
+}
+nav h1{
+    font-size: 2.4rem;
+    margin-right: 750px;
+}
+nav a{
+    text-decoration: none;
+    color: #e6d1bf;
+    font-size: 2.2rem;
+    margin-left: 60px;
+}
+
+main{
+    background: url(../img/libad\ wallpaper.png) no-repeat center center/cover;
+    height: 100vh;
+    width: 100%;
+}
+main header{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: 1.6rem;
+    padding-top: 190px;
+    margin-bottom: 90px;
+}
+.heroContent{
+    display: flex;
+    justify-content: center;
+}
+.heroContent img{
+    width: 670px;
+    border-radius: 20px;
+    background-color: #0000002f;
+    padding: 2px;
+}
+
+.historia{
+    display: flex;
+    background: url(../img/libad_color.png) no-repeat center center/cover;
+    height: 100%;
+    width: 100%;
+    border-top: 3px #000000 solid;
+}
+.historia article{
+    padding-left: 90px;
+    padding-top: 120px;
+}
+.resumo{
+    font-size: 1.8rem;
+}
+.albuns{
+    margin-top: 90px;
+    font-size: 1.8rem;
+}
+.historia aside{
+    padding-top: 160px;
+    padding-right: 90px;
+    padding-left: 160px;
+    padding-bottom: 130px;
+}
+.historia aside:hover{
+    transform: scale(1.05);
+}
+.historia aside img{
+    height: 600px;
+    border-radius: 10px;
+}
+
+.musicas{
+    display: flex;
+    background: url(../img/libad_color.png) no-repeat center center/cover;
+    height: 100%;
+    width: 100%;
+    border-top: 3px #000000 solid;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.musicHeader{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding-top: 70px;
+    margin-bottom: 80px;
+    font-size: 1.6rem;
+}
+.musicContender1{
+    display: flex;      
+    justify-content: center;
+}
+.musicCard{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-inline: 60px;
+}
+.musicCard h1{
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 2.1rem;
+}
+.musicContender2{
+    padding-top: 70px;
+    padding-bottom: 90px;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: url(../img/libad_color.png) no-repeat center center/cover;
+    height: 100%;
+    width: 100%;
+    border-top: 3px #000000 solid;
+}
+.footerImg{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 60px;
+    margin-bottom: 50px;
+}
+.footerImg img{
+    height: 90px;
+}
+.footerText{
+    font-size: 1.5rem;
+}
+footer img{
+    width: 100%;
+    height: auto;
+}
